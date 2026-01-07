@@ -10,11 +10,9 @@ comment
 
 code_clone()  {  
 
-      echo "clonning the code...."
-      git clone https://github.com/pratikpatil17/django-notes-app.git
-
+           echo "clonning the code...."
+           git clone https://github.com/pratikpatil17/django-notes-app.git
 }
-
 install_requirements()  {
 
 	echo " installing dependencies...."
